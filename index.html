@@ -311,6 +311,41 @@
             </tr>
           </tbody></table>
 
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:2.5% 2.5% 0% 2.5%;width:100%;vertical-align:middle;min-width:120px;">
+                <h3 style="margin: 0px;">cuRobo Motion Planning for Stretch 3 with Program-Driven Shared Autonomy</h3>
+                <em>Human-Centered Robotics Lab, University of Washington</em>, 2025
+                <br>
+                <a href="https://github.com/architjain19/curobo-stretch">code</a> /
+                <a href="assets/videos/stretch_curobo_demo.mp4">demo video</a> /
+                <a href="assets/videos/stretch_curobo_sim.mp4">sim video</a>
+              </td>
+            </tr>
+          </tbody></table>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:2.5% 1.0% 2.5% 2.5%;width:33%;vertical-align:middle;min-width:120px">
+                <img src="assets/gifs/stretch_program_editor.gif" alt="program editor and execution monitor" style="border-radius: 6%; width:auto; height:150px; max-width:100%;">
+              </td>
+              <td style="padding:2.5% 1.0% 2.5% 1.0%;width:33%;vertical-align:middle;min-width:120px">
+                <img src="assets/gifs/stretch_curobo_real.gif" alt="Stretch box pick-and-place" style="border-radius: 6%; width:auto; height:150px; max-width:100%;">
+              </td>
+              <td style="padding:2.5% 2.5% 2.5% 1.0%;width:33%;vertical-align:middle;min-width:120px">
+                <img src="assets/gifs/stretch_curobo_sim.gif" alt="cuRobo planning for Stretch in Isaac Sim" style="border-radius: 6%; width:auto; height:150px; max-width:100%;">
+              </td>
+            </tr>
+          </tbody></table>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:0% 2.5% 2.5% 2.5%;width:100%;vertical-align:middle;min-width:120px;">
+                <p style="margin-bottom: 0px;">
+                  At the Human-Centered Robotics Lab, I integrated NVIDIA cuRobo's GPU-accelerated motion planning with the Hello Robot Stretch 3 and extended the lab's shared-autonomy web teleoperation interface, <a href="https://digital.lib.washington.edu/researchworks/items/e433ceea-7a61-4e03-9486-fd59de4146f9">AccessTeleopKit</a>. I built the cuRobo setup for Stretch: a collision-sphere model of the robot, with the mobile base modeled as a single prismatic joint along its drive axis together with the lift, telescoping arm and wrist, plus a ROS 2 bridge connecting cuRobo's planner to the robot's controllers. I validated collision-free trajectory generation in simulation before deploying on hardware. I then implemented new perception and control services that plug into AccessTeleopKit's program editor, so users can compose manipulation sequences in the browser and execute them on the robot with cuRobo-planned motions. The human stays in control throughout: they can pause and confirm steps, stop, resume, or take over with manual teleoperation at any point. I demonstrated this end-to-end with a box pick-and-place program written and run entirely from the web interface.
+                </p>
+              </td>
+            </tr>
+          </tbody></table>
+
 <!-- RoboQA-Temporal project — hidden for now (uncomment to restore)
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
