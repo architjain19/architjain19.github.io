@@ -346,6 +346,40 @@
             </tr>
           </tbody></table>
 
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:2.5% 2.5% 0% 2.5%;width:100%;vertical-align:middle;min-width:120px;">
+                <h3 style="margin: 0px;">Unitree Go2 Simulation &amp; Locomotion Stack in ROS 2</h3>
+                <em>Open-source project</em>, 2024
+                <br>
+                <a href="https://github.com/architjain19/unitree-go2-ros2">code</a> /
+                <a href="assets/videos/go2_teleop.mp4">video</a>
+              </td>
+            </tr>
+          </tbody></table>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:2.5% 1.0% 2.5% 2.5%;width:33%;vertical-align:middle;min-width:120px">
+                <img src="assets/gifs/go2_teleop.gif" alt="Go2 walking in Gazebo under teleop" style="border-radius: 6%; width:auto; height:150px; max-width:100%;">
+              </td>
+              <td style="padding:2.5% 1.0% 2.5% 1.0%;width:33%;vertical-align:middle;min-width:120px">
+                <img src="assets/images/go2_velodyne_rviz.png" alt="Velodyne point cloud in RViz alongside Gazebo" style="border-radius: 6%; width:auto; height:150px; max-width:100%;">
+              </td>
+              <td style="padding:2.5% 2.5% 2.5% 1.0%;width:33%;vertical-align:middle;min-width:120px">
+                <img src="assets/images/go2_velodyne_gazebo.png" alt="Go2 with Velodyne LiDAR in Gazebo" style="border-radius: 6%; width:auto; height:150px; max-width:100%;">
+              </td>
+            </tr>
+          </tbody></table>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:0% 2.5% 2.5% 2.5%;width:100%;vertical-align:middle;min-width:120px;">
+                <p style="margin-bottom: 0px;">
+                  I developed an open-source ROS 2 Humble package that brings the Unitree Go2 quadruped into simulation with the <a href="https://github.com/chvmp/champ">CHAMP</a> hierarchical locomotion controller. I ported the Go2 robot description from ROS 1 to ROS 2, adding ros2_control interfaces to the URDF/xacro model, and built a CHAMP configuration package for the robot covering joint and link mappings, gait parameters, state estimation and ROS 2 launch files. The result is a Go2 that spawns in Gazebo and walks under velocity commands, with tunable gait parameters such as stance duration, swing height and walking height, and can be driven via keyboard teleoperation and visualized in RViz. I also integrated simulated perception sensors (IMU, Hokuyo 2D LiDAR and Velodyne 3D LiDAR) to support downstream mapping and navigation work. The package has been adopted by the community, with ~300 stars and 90+ forks on GitHub.
+                </p>
+              </td>
+            </tr>
+          </tbody></table>
+
 <!-- RoboQA-Temporal project — hidden for now (uncomment to restore)
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
